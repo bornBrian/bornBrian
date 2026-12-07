@@ -1,8 +1,8 @@
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1100&color=E6EDF3&vCenter=true&width=760&lines=Brian+%7C+Bri+Technologies;Shipping+AI+mobile+apps%2C+fintech+tools%2C+and+full-stack+systems;Exploring+LLMs%2C+blockchain%2C+and+3D+spatial+computing" alt="Brian — Bri Technologies" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0F172A,100:1E293B&height=210&section=header&text=Brian&fontSize=56&fontColor=E6EDF3&fontAlignY=38&desc=Founder%20%26%20Software%20Engineer%20%7C%20Bri%20Technologies&descSize=18&descColor=38BDF8&descAlignY=60&animation=fadeIn" alt="Brian — Bri Technologies" />
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://britechapps.com/">
     <img src="https://img.shields.io/badge/BRI_TECHNOLOGIES-BRITECHAPPS.COM-0F172A?style=for-the-badge&labelColor=090D16&color=38BDF8" alt="Bri Technologies Website" />
   </a>
@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/born-brian-34ba86248/">
     <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
@@ -26,6 +26,8 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=bornBrian&label=PROFILE_VIEWS&color=0F172A&style=flat-square" alt="Profile Views" />
 </p>
+
+---
 
 Building software under **[Bri Technologies](https://britechapps.com/)** across mobile, web, and backend services. Focused on practical AI integration, resilient APIs, and shipping products people actually use.
 
