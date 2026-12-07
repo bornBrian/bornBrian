@@ -34,7 +34,7 @@ Founder of **[Bri Technologies](https://britechapps.com/)**, an independent prod
       Consumer mobile application providing AI-powered skin scans, nine quantitative skin readings, personalized routines, and smart reminders.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=com.clearskinai.app"><img src="https://img.shields.io/badge/GET_IT_ON-GOOGLE_PLAY-0F172A?style=flat-square&logo=googleplay&logoColor=10B981&color=10B981" alt="Get ClearSkin AI on Google Play" /></a>
-      <a href="https://clearskinai.britechapps.com/"><img src="https://img.shields.io/badge/WEB-CLEARSKINAI.BRITECHAPPS.COM-0F172A?style=flat-square&color=38BDF8" alt="ClearSkin AI Website" /></a>
+      <a href="https://clearskin.britechapps.com/"><img src="https://img.shields.io/badge/WEB-CLEARSKINAI.BRITECHAPPS.COM-0F172A?style=flat-square&color=38BDF8" alt="ClearSkin AI Website" /></a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/bornBrian/allowance">Allowance AI</a></strong><br />
