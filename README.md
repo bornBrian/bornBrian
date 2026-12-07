@@ -24,53 +24,15 @@
   <a href="mailto:bonbrian2@gmail.com">
     <img src="https://img.shields.io/badge/bonbrian2%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email Brian" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=bornBrian&label=PROFILE_VIEWS&color=0F172A&style=flat-square" alt="Profile Views" />
 </p>
 
 Building software under **[Bri Technologies](https://britechapps.com/)** across mobile, web, and backend services. Focused on practical AI integration, resilient APIs, and shipping products people actually use.
 
-### Featured Builds
-
-* **[ClearSkin AI](https://play.google.com/store/apps/details?id=com.clearskinai.app)** — Mobile application published on Google Play providing AI-assisted skincare analysis and personalized routines.
-* **[Allowance AI](https://github.com/bornBrian/allowance)** — Built for the PayPal hackathon to bring automated allowance rules and intelligent spending workflows into money management.
-
-### Production Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,py,js,nextjs,flutter,git,linux&theme=dark" alt="Production technologies: Java, Spring Boot, Python, JavaScript, Next.js, Flutter, Git, Linux" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F89820" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
-</p>
-
-### Active Exploration
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,solidity,threejs,docker&theme=dark" alt="Active exploration: AI and LLMs, Blockchain, 3D and Spatial Computing" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/AI_%26_LLMs-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="AI and LLMs" />
-  <img src="https://img.shields.io/badge/Blockchain-0F172A?style=flat-square&logo=solidity&logoColor=FFFFFF" alt="Blockchain" />
-  <img src="https://img.shields.io/badge/3D_%26_Spatial_Computing-0F172A?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="3D and Spatial Computing" />
-</p>
-
-* **AI & LLMs:** Model evaluation, agent workflows, and production inference integration.
-* **Blockchain:** Smart contract architecture and decentralized application mechanics.
-* **3D & Spatial Computing:** Interactive 3D rendering pipelines and spatial interfaces.
-
-### GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bornBrian&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=10B981&text_color=C9D1D9" alt="bornBrian GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bornBrian&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="bornBrian Top Languages" />
-</p>
+```text
+$ whoami --verbose
+role      : Founder & Software Engineer @ Bri Technologies
+shipping  : ClearSkin AI (Google Play) | Allowance AI (PayPal Hackathon)
+stack     : Java · Spring Boot · Python · JavaScript · Next.js · Flutter
+frontier  : AI / LLMs · Blockchain · 3D & Spatial Computing
+principle : Ship working software first. Keep abstractions honest.
