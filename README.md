@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://britechapps.com/">
-    <img src="https://raw.githubusercontent.com/bornBrian/bornBrian/main/assets/bri-logo.png" width="22" height="22" align="absmiddle" alt="Bri Technologies Logo" />
+    <img src="https://raw.githubusercontent.com/bornBrian/bornBrian/main/assets/bri-logo.svg" width="24" height="24" align="absmiddle" alt="Bri Technologies Logo" />
   </a>
   <a href="https://britechapps.com/">
     <img src="https://img.shields.io/badge/BRI_TECHNOLOGIES-BRITECHAPPS.COM-0F172A?style=for-the-badge&labelColor=090D16&color=38BDF8" alt="Bri Technologies" />
@@ -126,7 +126,4 @@ Founder of **[Bri Technologies](https://britechapps.com/)**, an independent prod
 ---
 
 <p align="left">
-  <a href="https://github.com/bornBrian/bornBrian/issues/new?title=Visitor+Note&body=Hey+Brian%2C+stopped+by+your+profile%3A+">
-    <img src="https://img.shields.io/badge/VISITOR_GUESTBOOK-LEAVE_A_NOTE-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=090D16&color=38BDF8" alt="Leave a visitor note" />
-  </a>
-</p>
+  <a href="
