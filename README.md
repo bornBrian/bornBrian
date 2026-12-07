@@ -1,10 +1,10 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1100&color=E6EDF3&vCenter=true&width=760&lines=Brian+%7C+Bri+Technologies;Shipping+AI+mobile+apps%2C+fintech+tools%2C+and+full-stack+systems;Exploring+LLMs%2C+blockchain%2C+and+3D+spatial+computing" alt="Brian — Bri Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=E6EDF3&vCenter=true&width=880&lines=Brian+%7C+Bri+Technologies;AI+mobile+apps%2C+fintech+tools%2C+and+full-stack+systems;Exploring+LLMs%2C+blockchain%2C+and+3D+spatial+computing" alt="Brian — Bri Technologies" />
 </p>
 
 <p align="left">
   <a href="https://britechapps.com/">
-    <img src="https://img.shields.io/badge/BRI_TECHNOLOGIES-BRITECHAPPS.COM-0F172A?style=for-the-badge&labelColor=090D16&color=38BDF8" alt="Bri Technologies Website" />
+    <img src="https://img.shields.io/badge/BRI_TECHNOLOGIES-BRITECHAPPS.COM-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=090D16&color=38BDF8" alt="Bri Technologies Website" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.clearskinai.app">
     <img src="https://img.shields.io/badge/GOOGLE_PLAY-CLEARSKIN_AI-0F172A?style=for-the-badge&logo=googleplay&logoColor=10B981&labelColor=090D16&color=10B981" alt="ClearSkin AI on Google Play" />
@@ -24,7 +24,6 @@
   <a href="mailto:bonbrian2@gmail.com">
     <img src="https://img.shields.io/badge/bonbrian2%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email Brian" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=bornBrian&label=PROFILE_VIEWS&color=0F172A&style=flat-square" alt="Profile Views" />
 </p>
 
 Building software under **[Bri Technologies](https://britechapps.com/)** across mobile, web, and backend services. Focused on practical AI integration, resilient APIs, and shipping products people actually use.
